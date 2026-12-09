@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Small Task List — TASK-FSD-02</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Small Task List</h1>
+      <p class="subtitle">Add tasks, delete completed ones, and refresh safely.</p>
+    </header>
+
+    <form id="task-form" novalidate>
+      <input
+        type="text"
+        id="task-input"
+        placeholder="Enter a new task..."
+        aria-label="New task"
+        autocomplete="off"
+      />
+      <button type="submit" id="add-btn">Add Task</button>
+    </form>
+
+    <p id="error-msg" class="error-msg" role="alert" aria-live="polite"></p>
+
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty-state" class="empty-state">No tasks yet. Add one above!</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
